@@ -81,27 +81,43 @@ export function CardSkeleton({ footer = false }: { footer?: boolean }) {
   );
 }
 
-/** Page chrome while it loads: the real title (or a bar), a subtitle line, the filter bar, then `children`. */
+/** Page chrome while it loads: the real title (or a bar), a subtitle line or a row of controls, the filter bar, then `children`. */
 export function PageSkeleton({
   title,
   subtitle = true,
   filters = true,
+  controls,
   children,
 }: {
   title?: string;
   subtitle?: boolean;
   filters?: boolean;
+  /** Widths of controls that sit in a row beside the title (a date picker, a bare filter), as on /scores. */
+  controls?: string[];
   children: React.ReactNode;
 }) {
   return (
     <div role="status" aria-live="polite">
       <span className="sr-only">Loading…</span>
-      {title ? (
-        <h1 className="mb-1 text-xl font-bold tracking-tight">{title}</h1>
+      {controls ? (
+        <div className="mb-4 flex flex-wrap items-center gap-3">
+          <h1 className="page-title">{title}</h1>
+          {controls.map((w, i) => (
+            <Bone key={i} width={w} className="h-7" />
+          ))}
+        </div>
+      ) : title ? (
+        <h1 className="page-title">{title}</h1>
       ) : (
-        <Bone width="14rem" className="mb-2 h-6" />
+        <Bone width="14rem" className="my-0.5 h-6" />
       )}
-      {subtitle ? <Bone width="min(28rem, 80%)" className="mb-4 mt-2" /> : <div className="mb-4" />}
+      {controls ? null : subtitle ? (
+        <div className="page-lede py-1">
+          <Bone width="min(28rem, 80%)" />
+        </div>
+      ) : (
+        <div className="mb-4" />
+      )}
       {filters && (
         <div className="mb-4 flex flex-wrap gap-4 rounded border px-3 py-2.5" style={{ borderColor: 'var(--line)' }}>
           {['7rem', '5rem', '6rem', '4rem'].map((w) => (

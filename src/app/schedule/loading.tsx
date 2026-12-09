@@ -13,7 +13,7 @@ export default function Loading() {
             </span>
           ))}
         </div>
-        <div className="space-y-8">
+        <div className="space-y-6">
           {[8, 6].map((rows) => (
             <div key={rows}>
               <Bone width="14rem" className="mb-3 h-4" />
