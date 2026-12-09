@@ -12,8 +12,8 @@ export default async function OnOffLab({ searchParams }: { searchParams: Promise
   return (
     <div>
       <p className="eyebrow">Lab</p>
-      <h1 className="text-2xl font-bold tracking-tight">On/Off explorer</h1>
-      <p className="mb-3 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">On/Off explorer</h1>
+      <p className="page-lede">
         {season?.key} · {team?.city} {team?.name}, {lab.games} games with lineup data.
       </p>
       <Suspense>

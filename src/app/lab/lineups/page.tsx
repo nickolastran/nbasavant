@@ -12,8 +12,8 @@ export default async function LineupsLab({ searchParams }: { searchParams: Promi
   return (
     <div>
       <p className="eyebrow">Lab</p>
-      <h1 className="text-2xl font-bold tracking-tight">Lineup builder</h1>
-      <p className="mb-3 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Lineup builder</h1>
+      <p className="page-lede">
         {season?.key} · {team?.city} {team?.name}, {lab.games} games with lineup data. Ratings are points per 100 possessions.
       </p>
       <Suspense>

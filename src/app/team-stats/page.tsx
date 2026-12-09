@@ -108,8 +108,8 @@ export default async function TeamStatsPage({
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="mb-1 text-xl font-bold tracking-tight">Team Stats</h1>
-        <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+        <h1 className="page-title">Team Stats</h1>
+        <p className="page-lede">
           {seasonKey} {kind === 'regular' ? 'regular season' : kind}. Ratings are per 100 possessions, so they compare cleanly across teams that
           play at different speeds.
         </p>

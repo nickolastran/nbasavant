@@ -55,13 +55,13 @@ export default async function LandscapePage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold tracking-tight">Title Zone</h1>
-      <p className="mb-4 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Title Zone</h1>
+      <p className="page-lede">
         {season.key}. Every team&apos;s offense and defense against league average, turned so that good at both is up. The hatched region
         is where title teams live.
       </p>
 
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_21rem]">
+      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_21rem]">
         <Suspense fallback={<span aria-hidden className="skeleton block aspect-square w-full max-w-[760px] rounded-md" />}>
           <TitleZone teams={data.teams} frames={data.frames} />
         </Suspense>

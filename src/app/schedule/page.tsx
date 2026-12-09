@@ -158,8 +158,8 @@ export default async function SchedulePage({
   return (
     <div className="mx-auto max-w-5xl">
       <AutoRefresh active={rows.some((r) => r.state === 'live')} seconds={30} />
-      <h1 className="mb-1 text-xl font-bold tracking-tight">{team ? `${team} schedule` : 'Schedule'}</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">{team ? `${team} schedule` : 'Schedule'}</h1>
+      <p className="page-lede">
         {team
           ? `Every ${team} game in ${season?.key ?? 'this season'}.`
           : 'A week of games from the day you pick.'}{' '}
@@ -208,7 +208,7 @@ export default async function SchedulePage({
         </p>
       )}
 
-      <div className="space-y-8">
+      <div className="space-y-6">
         {sections
           .filter((sec) => sec.list.length)
           .map(({ title, list }) => {

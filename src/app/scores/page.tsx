@@ -90,7 +90,7 @@ export default async function ScoresPage({
   return (
     <div>
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <h1 className="text-xl font-bold tracking-tight">Scoreboard</h1>
+        <h1 className="page-title">Scoreboard</h1>
         <ScoresDate date={day} />
         {day === today && <span className="eyebrow" style={{ color: 'var(--accent)' }}>Today</span>}
       </div>

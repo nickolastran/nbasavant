@@ -63,8 +63,8 @@ export default async function ComparePage({
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="mb-1 text-xl font-bold tracking-tight">Compare {view}</h1>
-        <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+        <h1 className="page-title">Compare {view}</h1>
+        <p className="page-lede">
           Up to four {view}, {seasonKey} season. The better value in each row is bold.
         </p>
         {/* Switching sides starts a fresh comparison; the season carries over. */}
@@ -234,7 +234,7 @@ async function playerCompare(sp: Record<string, string>, seasonKey: string | und
       <>
         {duel && (
           <>
-            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
               {cards.map((c, i) => (
                 <PercentileBars
                   key={i}
@@ -303,7 +303,7 @@ async function playerCompare(sp: Record<string, string>, seasonKey: string | und
           />
         )}
 
-        <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {cards.map((c, i) => (
             <ShotChart
               key={c.id}
@@ -485,7 +485,7 @@ async function teamCompare(sp: Record<string, string>, seasonKey: string | undef
 
             <section>
               <h2 className="mb-2 text-sm font-semibold">Shot profiles</h2>
-              <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                 {teams.map((t, i) => (
                   <ShotChart key={t.id} shots={duel.shots[i]} title={`${t.city} ${t.name}`} subtitle={`${seasonKey} · sampled`} height={420} />
                 ))}

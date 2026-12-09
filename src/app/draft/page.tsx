@@ -49,8 +49,8 @@ export default async function DraftPage({
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">{year} Draft Class</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">{year} Draft Class</h1>
+      <p className="page-lede">
         {players.length} players from this class reached the NBA, in pick order. The drafting team isn&apos;t
         in the source data.
       </p>

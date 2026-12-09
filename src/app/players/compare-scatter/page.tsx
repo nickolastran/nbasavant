@@ -32,8 +32,8 @@ export default async function ScatterPage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold tracking-tight">Player scatter</h1>
-      <p className="mb-4 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Player scatter</h1>
+      <p className="page-lede">
         {season?.key}. Any two metrics, as percentiles or raw values. The dashed lines are the league average among qualified players.
         The rim preset uses on-court opponent shooting, not matchup data, which the play-by-play doesn&apos;t have.
       </p>

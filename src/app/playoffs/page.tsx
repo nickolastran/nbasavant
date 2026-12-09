@@ -54,9 +54,9 @@ export default async function PlayoffsPage({ searchParams }: { searchParams: Pro
   const [winner, loser] = b.finals?.top.team.id === b.finals?.winner ? [b.finals?.top, b.finals?.bottom] : [b.finals?.bottom, b.finals?.top];
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-3">
-        <h1 className="text-xl font-bold tracking-tight">NBA Playoffs {season?.key}</h1>
+        <h1 className="page-title">NBA Playoffs {season?.key}</h1>
         <Suspense>
           <FilterBar
             bare

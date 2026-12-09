@@ -57,8 +57,8 @@ export default async function LineupsPage({ searchParams }: { searchParams: Prom
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-bold tracking-tight">Lineups {season?.key}</h1>
-        <p className="mt-1 max-w-3xl text-sm" style={{ color: 'var(--ink-2)' }}>
+        <h1 className="page-title">Lineups {season?.key}</h1>
+        <p className="page-lede">
           Every {size === 5 ? 'five-man unit' : 'pair of teammates'} in the league, rated per 100 possessions together
           {size === 2 ? ' across every lineup they shared' : ''}. Best first by net rating; click Net again for the worst.
           Showing units with {floor} minutes or more{sp.min ? '' : ` (${FLOOR[size]} over 82 games, prorated)`}.

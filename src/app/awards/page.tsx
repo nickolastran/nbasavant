@@ -100,8 +100,8 @@ export default async function AwardsPage({ searchParams }: { searchParams: Promi
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Awards Race</h1>
-      <p className="mb-4 max-w-3xl text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Awards Race</h1>
+      <p className="page-lede">
         {season?.key}. Our ladders from the numbers, not a forecast of the vote: each player is ranked by his
         average z-score across the stats under each award, weighted equally, against the eligible field. To be
         eligible: 70% of his team&apos;s games and about 12 minutes a game; Most Improved also 41 games last

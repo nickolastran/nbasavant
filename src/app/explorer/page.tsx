@@ -33,8 +33,8 @@ export default async function ExplorerPage({ searchParams }: { searchParams: Pro
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Leaderboards</h1>
-      <p className="mb-4 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Leaderboards</h1>
+      <p className="page-lede">
         {rows.length} {view === 'teams' ? 'teams' : 'players'} in {season?.key ?? 'no season'}. Shot profile, defense and on/off columns come from
         play-by-play and start in 2026-27. Formulas are in <code>docs/METRICS.md</code>.
       </p>

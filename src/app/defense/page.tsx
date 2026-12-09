@@ -92,8 +92,8 @@ export default async function DefensePage({ searchParams }: { searchParams: Prom
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-bold tracking-tight">Defense {season?.key}</h1>
-        <p className="mt-1 max-w-3xl text-sm" style={{ color: 'var(--ink-2)' }}>
+        <h1 className="page-title">Defense {season?.key}</h1>
+        <p className="page-lede">
           What opponents shot with each player on the floor, against what the league makes from those same shots. The
           play-by-play doesn&apos;t say who contested a shot, so this is all five defenders sharing every attempt:
           it says as much about teammates and luck as about him, and it steadies over a season. Qualifiers faced{' '}

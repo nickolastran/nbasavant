@@ -87,7 +87,7 @@ export default async function StandingsPage({
 
   return (
     <div className="space-y-4">
-      <h1 className="text-xl font-bold tracking-tight">
+      <h1 className="page-title">
         NBA {cup && 'Cup '}Standings {season?.key}
       </h1>
 

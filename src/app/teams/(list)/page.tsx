@@ -22,8 +22,8 @@ export default async function TeamsPage() {
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Teams</h1>
-      <p className="mb-5 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Teams</h1>
+      <p className="page-lede">
         {rows.length} franchises, {season?.key} records. Open one for its roster, leaders, schedule and every
         season it has played.
       </p>

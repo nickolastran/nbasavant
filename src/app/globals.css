@@ -208,6 +208,18 @@ body {
   color: var(--ink-3);
 }
 
+/* Every page opens the same way: title, one line of context, then 1rem to the page.
+   In the components layer so a utility on the element can still override it. */
+@layer components {
+  .page-title {
+    @apply text-xl font-bold tracking-tight;
+  }
+  .page-lede {
+    @apply mb-4 mt-1 max-w-3xl text-sm;
+    color: var(--ink-2);
+  }
+}
+
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);

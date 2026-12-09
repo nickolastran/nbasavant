@@ -53,8 +53,8 @@ export default async function DepthChartsPage({
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Depth Charts</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Depth Charts</h1>
+      <p className="page-lede">
         {seasonKey} rotations, ordered by minutes played at each listed position — not by an
         official roster order, which the source data doesn&apos;t publish.
       </p>

@@ -45,8 +45,8 @@ export default async function FingerprintsPage() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold tracking-tight">Team fingerprints</h1>
-      <p className="mb-4 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Team fingerprints</h1>
+      <p className="page-lede">
         {season?.key}. How each team plays, not how well: the bar is where the team sits among the {rows.length} for that trait (the tick is the
         league&apos;s middle), with the value beside it. Rim rate is the share of shots in the restricted area, from play-by-play.
       </p>

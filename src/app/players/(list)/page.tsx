@@ -174,8 +174,8 @@ export default async function PlayersPage({
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Player Stats</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Player Stats</h1>
+      <p className="page-lede">
         {data.length} {qualified ? 'qualified ' : ''}players in the {seasonKey}{' '}
         {kind === 'regular' ? 'regular season' : kind}
         {qualified && most > 0 && <> (70% of their team&apos;s games: {minGames(most)} of {most})</>}. Click a column to sort; cells are shaded by percentile against

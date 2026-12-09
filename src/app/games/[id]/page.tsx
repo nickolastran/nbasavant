@@ -278,7 +278,7 @@ async function PastGame({ game, standings }: { game: GameRow; standings: Standin
     orderBy: [{ started: 'desc' }, { min: 'desc' }],
   });
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <Header game={game} standings={standings} away={{ score: game.awayScore }} home={{ score: game.homeScore }} status={game.status} />
       {logs.length === 0 && (
         <p className="panel p-6 text-sm" style={{ color: 'var(--ink-2)' }}>

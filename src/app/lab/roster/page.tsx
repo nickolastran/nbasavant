@@ -38,8 +38,8 @@ export default async function RosterLab() {
   return (
     <div>
       <p className="eyebrow">Lab</p>
-      <h1 className="text-2xl font-bold tracking-tight">Build-a-Roster</h1>
-      <p className="mb-4 mt-1 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Build-a-Roster</h1>
+      <p className="page-lede">
         {season?.key}. Pick eight to ten players from across the league and see the team they project to. There is no salary cap here: the site has no
         contract data yet.
       </p>

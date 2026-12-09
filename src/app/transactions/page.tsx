@@ -78,8 +78,8 @@ export default async function TransactionsPage({
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Transactions</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Transactions</h1>
+      <p className="page-lede">
         {moves.length} moves in {seasonKey(year)} (July to June), newest first, from the NBA&apos;s transaction log.
         It starts with the 2015-16 offseason.
       </p>
@@ -107,7 +107,7 @@ export default async function TransactionsPage({
         </p>
       )}
 
-      <div className="space-y-5">
+      <div className="space-y-6">
         {[...days].map(([day, entries]) => (
           <section key={day}>
             <h2 className="eyebrow mb-2">

@@ -105,8 +105,8 @@ export default async function GameFeedPage({ searchParams }: { searchParams: Pro
 
   return (
     <div>
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-xl font-bold tracking-tight">Game Feed</h1>
+      <div className="mb-4 flex flex-wrap items-center gap-3">
+        <h1 className="page-title">Game Feed</h1>
         <FeedDate date={date} />
       </div>
 

@@ -111,8 +111,8 @@ export default async function ShotsPage({
 
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">Shot Chart Analyzer</h1>
-      <p className="mb-4 text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">Shot Chart Analyzer</h1>
+      <p className="page-lede">
         {total.toLocaleString()} attempts match these filters
         {total > MAX_PLOTTED && ` — plotting the first ${MAX_PLOTTED.toLocaleString()}`}.
       </p>
@@ -158,7 +158,7 @@ export default async function ShotsPage({
         </p>
       )}
 
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
         <ShotChart
           shots={shots.map(
             (s): Shot => ({

@@ -20,8 +20,8 @@ export function NoData({
 }) {
   return (
     <div>
-      <h1 className="mb-1 text-xl font-bold tracking-tight">{title}</h1>
-      <p className="mb-5 max-w-2xl text-sm" style={{ color: 'var(--ink-2)' }}>
+      <h1 className="page-title">{title}</h1>
+      <p className="page-lede">
         {blurb}
       </p>
 
