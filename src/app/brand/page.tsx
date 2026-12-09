@@ -27,10 +27,10 @@ const TYPE = [
 ];
 const RULES: { ok: boolean; text: string }[] = [
   { ok: true, text: 'Set the wordmark in ink on paper or white, or reversed on ink.' },
-  { ok: true, text: 'Keep clear space around the mark equal to one of its dots.' },
+  { ok: true, text: 'Keep clear space around the mark equal to a quarter of its width.' },
   { ok: true, text: 'Use team colors as accents: a rule, a bar, a dot.' },
   { ok: true, text: 'Print the value next to every colored mark.' },
-  { ok: false, text: 'Don’t recolor the mark’s three dots; they are the percentile scale.' },
+  { ok: false, text: 'Don’t recolor the ball’s four zones; they are the cold-to-hot scale.' },
   { ok: false, text: 'Don’t set body text on a team color.' },
   { ok: false, text: 'Don’t use red and blue for anything but above and below average.' },
   { ok: false, text: 'Don’t stretch, outline or add effects to the wordmark.' },
@@ -63,15 +63,15 @@ export default function BrandPage() {
             <Wordmark className="text-3xl" />
           </div>
           <div className="flex h-36 items-center justify-center gap-3 rounded-md" style={{ background: 'var(--ink)' }}>
-            <LogoMark size={44} />
+            <LogoMark size={44} line="var(--on-ink)" />
             <span className="text-3xl font-extrabold uppercase tracking-tight" style={{ color: 'var(--on-ink)' }}>
               NBA<span className="px-[1px] font-light opacity-60">{'//'}</span>Savant
             </span>
           </div>
         </div>
         <p className="mt-3 max-w-prose text-sm" style={{ color: 'var(--ink-2)' }}>
-          The mark is three percentile tracks with their dots at poor, average and elite: the site&apos;s signature chart
-          at icon size. Minimum size 16px. The wordmark is Archivo ExtraBold caps with a light double slash.
+          The mark is Hot Zones: a basketball whose seams split it into zones, shaded cold to hot like a shot chart. Its seams take the
+          ink of whatever it sits on. Minimum size 16px. The wordmark is Archivo ExtraBold caps with a light double slash.
         </p>
       </Section>
 
