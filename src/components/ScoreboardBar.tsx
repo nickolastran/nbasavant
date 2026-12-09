@@ -159,14 +159,14 @@ export function GameCard({ g }: { g: Game }) {
     >
       <span className="flex items-center gap-1.5 text-[0.6875rem] font-semibold">
         {state === 'live' && (
-          <span aria-hidden className="live-dot" />
+          <span aria-hidden className="live-dot shrink-0" />
         )}
-        <span style={{ color: state === 'live' ? 'var(--hot)' : final ? 'var(--ink-3)' : 'var(--accent)' }}>
+        <span className="shrink-0 whitespace-nowrap" style={{ color: state === 'live' ? 'var(--hot)' : final ? 'var(--ink-3)' : 'var(--accent)' }}>
           {state === 'live' && <span className="mr-1 font-bold uppercase tracking-[0.08em]">Live</span>}
           <Tip day={g.date} status={g.status} />
         </span>
         {tag && (
-          <span className="ml-auto truncate font-normal" style={{ color: 'var(--ink-3)' }}>
+          <span className="ml-auto min-w-0 truncate font-normal" style={{ color: 'var(--ink-3)' }}>
             {tag}
           </span>
         )}

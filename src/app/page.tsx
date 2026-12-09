@@ -184,7 +184,7 @@ async function HomeContent() {
           {features.map((f) => (
             <Link key={f.kicker} href={`/teams/${f.team.abbr}`} className="panel group block overflow-hidden no-underline" style={{ color: 'var(--ink)' }}>
               <div className="h-1" style={{ background: f.team.color }} />
-              <div className="flex items-end gap-4 p-4">
+              <div className="flex items-center gap-4 p-4">
                 <div className="min-w-0 flex-1">
                   <p className="eyebrow flex items-center gap-1.5">
                     <TeamMark abbr={f.team.abbr} color={f.team.color} size={14} />
